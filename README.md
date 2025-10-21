@@ -8,8 +8,12 @@
 ### 🧰 Tech Stack  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Ember](https://img.shields.io/badge/ember%20js-E04E39?logo=emberdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?logo=node-dot-js&logoColor=white)
+![.Net](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft%20sql%20server&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
+![Azure](https://img.shields.io/badge/azure-0089D6?logo=microsoft-azure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
@@ -48,8 +52,6 @@ My focus is on building systems that are secure, maintainable, and composable �
 ### 🌐 Connect  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joe%20Stein-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joestein/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-joestein.dev-000000?logo=vercel&logoColor=white)](https://joestein.dev)
-[![Email](https://img.shields.io/badge/Email-hello%40joestein.dev-D14836?logo=gmail&logoColor=white)](mailto:hello@joestein.dev)
 
 ---
 
