@@ -1,58 +1,63 @@
-# 👋 Hi, I’m Joe Stein
+# Joe Stein
 
-**Full-Stack Software Engineer** | Building scalable, secure, and maintainable systems.  
-10+ years experience across startups and enterprise — focused on thoughtful design, strong data models, and lasting architecture.
+I build software around the people, data, and business processes it serves. My interests span application architecture, product engineering, and the evolving relationship between engineers and AI.
 
----
+## Ask about my work
 
-### 🧰 Tech Stack  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Ember](https://img.shields.io/badge/ember%20js-E04E39?logo=emberdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?logo=node-dot-js&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft%20sql%20server&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-0089D6?logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+The easiest way to explore my engineering experience, projects, and approach to building software is to ask.
 
----
+[![Ask a question. Pull the receipts. Visit joestein.dev, an interactive engineering portfolio.](https://joestein.dev/social/portfolio-v1.png)](https://joestein.dev)
 
-## 🧭 Engineering Philosophy
+**[Explore joestein.dev](https://joestein.dev)** — a conversational engineering portfolio with answers grounded in structured records of my work.
 
-### 💽 Data first, structure always  
-Every system begins with understanding its data.  
-Whether designing Ember models, TypeScript interfaces, or backend schemas, I start with the domain — what we know, what we need, and how data flows.  
-From that foundation, UI and API decisions become straightforward, not reactive.  
+## Beyond the public repositories
 
----
+Much of my engineering work lives in private company repositories. At The Estée Lauder Companies, a Fortune 500 enterprise, I built and modernized applications for global supply chain, manufacturing, and internal business operations. At Booker, I helped evolve multi-tenant SaaS for salon and spa booking, point of sale, and business management from a Series B startup through its acquisition by Mindbody, contributing to shared payments and mobile integrations. At Paycor, my work included enterprise payroll, performance engineering, automation, and financial integrations.
 
-### ⚙️ Consistency over cleverness  
-Predictable systems scale better than intricate ones.  
-I value clear naming, strong typing, and simple patterns that every engineer can reason about.  
-Conventions create alignment — from Ember’s route-first design to modern REST and event-driven APIs.  
+The public repositories below represent a more recent collection of hands-on engineering work.
 
----
+## How I build
 
-### 🧩 Separation of concerns is not optional  
-Code should tell a clean story: where data comes from, how it’s transformed, and where it lives.  
-That clarity applies equally to React components, backend services, and integration boundaries.  
-It’s the difference between software that grows and software that decays.  
+I start with the business domain, make data and integration contracts explicit, and let those contracts inform the application architecture. I favor semantic interfaces, separation of concerns, and native platform capabilities over unnecessary abstraction.
 
----
+```mermaid
+flowchart LR
+    A["Business domain"] --> B["Explicit contracts"]
+    B --> C["Interfaces & integrations"]
+    C --> D["Verified behavior"]
+    D -. Feedback .-> A
+```
 
-### 🌱 Evolve, don’t chase  
-Having worked through multiple generations of frameworks and platforms, I adapt patterns rather than trends.  
-Tools change; principles don’t.  
-My focus is on building systems that are secure, maintainable, and composable — from the database layer up to the UI.  
+An agent-friendly codebase should also be an engineer-friendly codebase. Clear contracts, consistent conventions, focused tests, and documented decisions give contributors the context to work independently and improve the system.
 
----
+AI changes how I build, not what I'm accountable for: security, quality, user experience, cost, and maintainability.
 
-### 🌐 Connect  
+## Selected projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joe%20Stein-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joestein/)
+### Archtypica — vinyl catalogue and storefront
 
----
+A Next.js and Sanity application for browsing and maintaining a catalogue of more than 6,000 vinyl records. Optimized image delivery, reserved artwork dimensions, incremental loading, and persistent cart state demonstrate the architectural foundations of a responsive, image-intensive commerce experience.
 
-💬 *“Good architecture is invisible — it lets teams focus on solving the right problems.”*
+[Live catalogue](https://www.archtypica.com/vinyl) · [Source](https://github.com/joestein216/monorepo/tree/main/apps/archtypica)
+
+### LUFF Photography — folder-driven publishing
+
+A Next.js photography portfolio backed by Dropbox. Native folder automations convert HEIC images to JPEG and move them into a published collection; server-side OAuth and temporary image delivery connect that collection to a responsive gallery. The photographer publishes through tools they already use.
+
+[Live portfolio](https://www.luffphoto.com/) · [Source](https://github.com/joestein216/luffphoto)
+
+### Freaky Frank — interactive electronic press kit
+
+A structured-content application for an artist's mixes, performance videos, event listings, and booking inquiries. Built with Next.js and Sanity, it provides browser-based content management and reuses application patterns developed for music and event promotion.
+
+[Live EPK](https://www.freakyfrank.com) · [Source](https://github.com/joestein216/monorepo/tree/main/apps/freakyfrank)
+
+## The making of joestein.dev
+
+The portfolio is also one of its own portfolio pieces. I documented the engineering decisions behind it: structured content, semantic interface contracts, evidence-supported AI responses, and collaborative human–AI development.
+
+[![The making of joestein.dev — structured content, grounded AI, and human judgment.](https://joestein.dev/social/colophon-v1.png)](https://joestein.dev/colophon)
+
+[Read the build story](https://joestein.dev/colophon) · [Explore the implementation](https://github.com/joestein216/monorepo/tree/main/apps/joestein.dev)
+
+![Bring your things… do your thing! A gramophone connects familiar inputs to digital outcomes.](https://joestein.dev/brand/welcome-banner.svg)
